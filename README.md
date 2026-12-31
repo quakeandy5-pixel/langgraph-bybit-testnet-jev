@@ -41,3 +41,9 @@ cd ~/workspace/langgraph-bybit-testnet
 - Podpiąć `log_decision`/`mature` pod węzły grafu i raport kalibracji.
 - Dodać węzły: pozycje/saldo, zamknięcie pozycji.
 - Backtest strategii przed jakimkolwiek mainnetem.
+
+## Szybki start
+```bash
+pip install -r requirements.txt
+python main.py   # demo mock + Jev, dry-run, bez kluczy
+```
